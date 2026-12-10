@@ -50,8 +50,6 @@ def init_state() -> None:
         st.session_state.messages = load_messages()
     if "filters_expanded" not in st.session_state:
         st.session_state.filters_expanded = True
-    if "copy_text_trigger" not in st.session_state:
-        st.session_state.copy_text_trigger = None
 
 
 def inject_custom_css() -> None:
@@ -136,27 +134,101 @@ def inject_custom_css() -> None:
     )
 
 
-def trigger_clipboard_copy(text: str) -> None:
-    """Run a tiny JS snippet to copy text to the user's clipboard."""
-    escaped = json.dumps(text)
+def render_copy_button(text: str, label: str = "Copiar direto", primary: bool = False) -> None:
+    """Render an HTML button that copies text synchronously on click."""
+    escaped_text = json.dumps(text)
+    escaped_label = html.escape(label)
+    bg = "#5B3E31" if primary else "#FFFFFF"
+    fg = "#FFFFFF" if primary else "#2E231E"
+    border = "#5B3E31" if primary else "#D8CFC7"
+    hover_bg = "#4A3126" if primary else "#F6F0EB"
+
     components.html(
         f"""
-        <script>
-        (async () => {{
-            try {{
-                await navigator.clipboard.writeText({escaped});
-            }} catch (err) {{
-                const ta = document.createElement('textarea');
-                ta.value = {escaped};
-                document.body.appendChild(ta);
-                ta.select();
-                document.execCommand('copy');
-                document.body.removeChild(ta);
+        <!DOCTYPE html>
+        <html>
+        <head>
+        <style>
+            html, body {{
+                margin: 0;
+                padding: 0;
+                background: transparent;
+                overflow: hidden;
             }}
-        }})();
-        </script>
+            button {{
+                width: 100%;
+                height: 38px;
+                border-radius: 8px;
+                border: 1px solid {border};
+                background-color: {bg};
+                color: {fg};
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 13px;
+                font-weight: 500;
+                cursor: pointer;
+                transition: background-color 0.15s ease, border-color 0.15s ease;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }}
+            button:hover {{
+                background-color: {hover_bg};
+                border-color: #5B3E31;
+            }}
+            button.copied {{
+                background-color: #E8F5E9 !important;
+                color: #1B5E20 !important;
+                border-color: #66BB6A !important;
+            }}
+        </style>
+        </head>
+        <body>
+            <button id="copyBtn" type="button">{escaped_label}</button>
+            <script>
+            const btn = document.getElementById('copyBtn');
+            const payload = {escaped_text};
+            const originalLabel = {json.dumps(label)};
+            btn.addEventListener('click', async () => {{
+                let ok = false;
+                if (navigator.clipboard && window.isSecureContext) {{
+                    try {{
+                        await navigator.clipboard.writeText(payload);
+                        ok = true;
+                    }} catch (e) {{
+                        ok = false;
+                    }}
+                }}
+                if (!ok) {{
+                    const ta = document.createElement('textarea');
+                    ta.value = payload;
+                    ta.style.position = 'fixed';
+                    ta.style.left = '-9999px';
+                    document.body.appendChild(ta);
+                    ta.focus();
+                    ta.select();
+                    try {{
+                        ok = document.execCommand('copy');
+                    }} catch (e) {{
+                        ok = false;
+                    }}
+                    document.body.removeChild(ta);
+                }}
+                if (ok) {{
+                    btn.textContent = '✓ Copiado!';
+                    btn.classList.add('copied');
+                    setTimeout(() => {{
+                        btn.textContent = originalLabel;
+                        btn.classList.remove('copied');
+                    }}, 1500);
+                }} else {{
+                    btn.textContent = 'Use Ctrl+C';
+                }}
+            }});
+            </script>
+        </body>
+        </html>
         """,
-        height=0,
+        height=40,
     )
 
 
@@ -243,13 +315,9 @@ def dialog_fill_and_copy(msg: dict) -> None:
         key=f"final_edit_{msg.get('id')}",
     )
 
-    st.caption("Clique no ícone de copiar no canto superior direito da caixa abaixo ou use o botão:")
+    st.caption("Clique no botão abaixo ou no ícone de copiar no canto superior direito da caixa:")
+    render_copy_button(edited_text, label="📋 Copiar mensagem personalizada", primary=True)
     st.code(edited_text, language=None, wrap_lines=True)
-
-    if st.button("📋 Copiar mensagem personalizada", type="primary", use_container_width=True):
-        st.session_state.copy_text_trigger = edited_text
-        st.toast("Mensagem copiada para a área de transferência!")
-        st.rerun()
 
 
 @st.dialog("Mover posição da mensagem")
@@ -367,10 +435,6 @@ def main() -> None:
     )
     init_state()
     inject_custom_css()
-
-    if st.session_state.copy_text_trigger is not None:
-        trigger_clipboard_copy(st.session_state.copy_text_trigger)
-        st.session_state.copy_text_trigger = None
 
     messages = st.session_state.messages
 
@@ -517,10 +581,7 @@ def main() -> None:
                     # Row 2: Direct Copy, Edit, Delete
                     r2_c1, r2_c2, r2_c3 = st.columns([0.42, 0.29, 0.29])
                     with r2_c1:
-                        if st.button("Copiar direto", key=f"copy_{msg_id}_{idx}", use_container_width=True):
-                            st.session_state.copy_text_trigger = msg.get("text", "")
-                            st.toast("Mensagem copiada!")
-                            st.rerun()
+                        render_copy_button(msg.get("text", ""), label="Copiar direto", primary=False)
                     with r2_c2:
                         if st.button("Editar", key=f"edit_{msg_id}_{idx}", use_container_width=True):
                             dialog_edit_message(msg)

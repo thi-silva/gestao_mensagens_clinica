@@ -1,0 +1,404 @@
+[
+  {
+    "cat": 0,
+    "title": "BEM VINDO",
+    "text": "Olá! Tudo bem? Seja bem-vindo(a)!\n\nMe chamo Camila, sou assistente de Thaís Inojosa – Tricologia Estética e ficarei responsável pelo seu atendimento.\n\nSomos especializados em tratamentos para queda de cabelo. Para que eu possa lhe orientar melhor, me conta: o que mais te incomoda hoje em relação ao seu cabelo? ✨",
+    "id": 99
+  },
+  {
+    "id": 1,
+    "cat": 0,
+    "title": "1º",
+    "text": "Olá! Tudo bem? Seja bem-vindo(a)! ✨\n\nMe chamo Camilla, sou assistente da Thaís Inojosa – Tricologia Estética, e será um prazer acompanhar seu atendimento.\n\nComo posso ajudá-lo(a)?"
+  },
+  {
+    "cat": 0,
+    "title": "ACEITA PLANO?",
+    "text": "A Dra. Thaís Inojosa realiza atendimentos particulares. \n\nA consulta é individualizada e inclui uma avaliação capilar completa, com tricoscopia digital para análise do couro cabeludo e dos fios. O atendimento é realizado com horário agendado e tem duração média de 45 minutos.\n\nGostaria de saber o valor da consulta?",
+    "id": 97
+  },
+  {
+    "id": 2,
+    "cat": 0,
+    "title": "QUANDO JÁ APARECE O NOME",
+    "text": "Bom dia, Sra. [Nome]! Tudo bem?\n\nSerá um prazer lhe explicar como funciona a consulta com a Dra. Thaís e apresentar todos os detalhes, incluindo os valores e as condições de pagamento."
+  },
+  {
+    "id": 4,
+    "cat": 0,
+    "title": "QUANDO NÃO APARECER NOME DA PACIENTE",
+    "text": "Bom dia! Antes de iniciarmos nosso atendimento, poderia me informar seu nome, por gentileza?"
+  },
+  {
+    "cat": 1,
+    "title": "O QUE MAIS TE INCOMADA?",
+    "text": "Essa é uma das queixas que recebemos aqui no consultório. Durante a avaliação, ela realizará uma investigação completa para compreender seu caso e traçar um planejamento individualizado.",
+    "id": 94
+  },
+  {
+    "cat": 1,
+    "title": "CONSULTA",
+    "text": "A Dra. Thaís Inojosa é especialista em Tricologia Estética.\n\nA consulta é individualizada e inclui uma avaliação capilar completa, com tricoscopia digital para análise do couro cabeludo e dos fios. O atendimento é realizado com horário agendado e tem duração média de 45 minutos.",
+    "id": 92
+  },
+  {
+    "id": 6,
+    "cat": 1,
+    "title": "O VALOR INCLUI",
+    "text": "*Investimento:*\n\n•  *R$ 385,00* no Pix ou cartão.\n•  No pagamento no ato do agendamento, você garante a condição especial de *R$ 350,00.*\n\n*Informações Importantes:*\n\n•⁠  ⁠Retorno incluso, válido em até 90 dias.\n•⁠  ⁠A confirmação do horário é realizada mediante pagamento dentro do prazo estabelecido."
+  },
+  {
+    "id": 9,
+    "cat": 4,
+    "title": "QUANDO PACIENTE ACEITAR AGENDAR",
+    "text": "Me informe seu nome completo, por favor."
+  },
+  {
+    "id": 14,
+    "cat": 3,
+    "title": "CHAMADA 1º",
+    "text": "O horário do sr. Maurilio ficou agendado para *quarta-feira, dia 30/12 às 16h30.*\n\nPara confirmar o agendamento, o pagamento deverá ser realizado até 48 horas de antecedência da consulta, ou seja *o pagamento deverá realizado até o o dia 28/12*"
+  },
+  {
+    "cat": 3,
+    "title": "chamada 2",
+    "text": "A senhora gostaria de aproveitar a *condição especial de R$ 350,00* para pagamento antecipado via Pix?",
+    "id": 68
+  },
+  {
+    "cat": 3,
+    "title": "Se aceitar o valor promocional:",
+    "text": "Ótimo! Vou lhe encaminhar a chave Pix para que possa realizar o pagamento.",
+    "id": 67
+  },
+  {
+    "cat": 3,
+    "title": "Se ela preferir pagar posteriormente:",
+    "text": "Sem problemas, sra/sr. fulano! Nesse caso, o valor será de R$ 385,00. A senhora prefere realizar o pagamento via Pix ou cartão de crédito?",
+    "id": 69
+  },
+  {
+    "id": 16,
+    "cat": 3,
+    "title": "Se a paciente escolher Pix:",
+    "text": "Certo, sr.sra fulana! Vou lhe encaminhar a chave Pix para realizar o pagamento"
+  },
+  {
+    "cat": 3,
+    "title": "CHAVE PIX",
+    "text": "CHAVE PIX 🔑 \n\nCNPJ:\n44.425.226/0001-00\n\nNOME DA TITULAR:\nINOJOSA TRICOLOGIA\n\n⚠️ Após realizar, por favor, envia pra mim o comprovante para manter o controle e deixar sua data e horário reservados!",
+    "id": 65
+  },
+  {
+    "id": 38,
+    "cat": 4,
+    "title": "DISPONIBILIDADE",
+    "text": "Temos disponibilidade na [dia da semana], dia [data], às [horário]. Esse horário daria certo para a senhora?\n\nTemos disponibilidade na [dia da semana], dia [data], às [horário]. Esse horário daria certo para o senhor?"
+  },
+  {
+    "id": 41,
+    "cat": 4,
+    "title": "SURGIU DISPONIBILIDADE",
+    "text": "Surgiu uma disponibilidade na [dia da semana], dia [data], às [horário]. A senhora gostaria de aproveitar esse horário para sua consulta?\n\nSurgiu uma disponibilidade na [dia da semana], dia [data], às [horário]. O senhor gostaria de aproveitar esse horário para sua consulta?"
+  },
+  {
+    "id": 35,
+    "cat": 4,
+    "title": "REAGENDAMENTO",
+    "text": "Muito obrigada pelo retorno. A senhora gostaria que eu verificasse uma nova data para reagendarmos seu atendimento?"
+  },
+  {
+    "id": 24,
+    "cat": 4,
+    "title": "NÃO TEM DISPONIBILIDADE antes da DATA",
+    "text": "No momento, não temos horários disponíveis antes dessa data. Mas, caso surja alguma disponibilidade, entrarei em contato com a senhora para avisá-la. Pode ser?\n\nNo momento, não temos horários disponíveis antes dessa data. Mas, caso surja alguma disponibilidade, entrarei em contato com o senhor para avisá-lo. Pode ser?"
+  },
+  {
+    "cat": 4,
+    "title": "NÃO TEM DISPONIBILIDADE NA  SEMANA",
+    "text": "Para esta semana, nossa agenda já está completa. Mas, caso surja algum horário, entrarei em contato com a senhora. Pode ser?\n\nPara esta semana, nossa agenda já está completa. Mas, caso surja algum horário, entrarei em contato com o senhor. Pode ser?",
+    "id": 70
+  },
+  {
+    "cat": 4,
+    "title": "Quando o paciente deseja um horário MAIS TARDE",
+    "text": "No momento, não temos horários disponíveis após esse horário. Mas, caso surja alguma disponibilidade mais tarde, entrarei em contato com o senhor. Pode ser?\n\nNo momento, não temos horários disponíveis após esse horário. Mas, caso surja alguma disponibilidade mais tarde, entrarei em contato com a senhora. Pode ser?",
+    "id": 71
+  },
+  {
+    "id": 11,
+    "cat": 4,
+    "title": "FALOU E NÃO DEU CONTINUIDADE NO AGENDAMENTO",
+    "text": "Bom dia, Sr. [Nome]! Tudo bem? Estou entrando em contato para saber se o senhor gostaria de dar continuidade ao agendamento da sua consulta com Thaís."
+  },
+  {
+    "id": 33,
+    "cat": 3,
+    "title": "AGUARDO DO COMPROVANTE - CARTÃO:",
+    "text": "Certo, sra.sr fulano! Vou providenciar seu link de pagamento e encaminhá-lo em instantes. Assim que realizar o pagamento, peço, por gentileza, que me envie o comprovante para confirmarmos seu agendamento."
+  },
+  {
+    "cat": 8,
+    "title": "NA SEGUNDA - ÓTIMA SEMANA",
+    "text": "Desejamos uma excelente semana! ✨",
+    "id": 80
+  },
+  {
+    "cat": 8,
+    "title": "QUANDO CONFIRMA O ATENDIMENTO",
+    "text": "Desejamos um ótimo dia e até logo! ✨",
+    "id": 83
+  },
+  {
+    "id": 25,
+    "cat": 8,
+    "title": "TERÇA A QUINTA",
+    "text": "Desejamos um ótimo dia!✨"
+  },
+  {
+    "cat": 8,
+    "title": "TERÇA A QUINTA",
+    "text": "Desejamos uma ótima tarde!✨",
+    "id": 79
+  },
+  {
+    "cat": 8,
+    "title": "FDS SENHORA",
+    "text": "Desejamos um excelente final de semana! ✨",
+    "id": 77
+  },
+  {
+    "id": 18,
+    "cat": 2,
+    "title": "ESSES TRATAMENTOS PODEM SER FEITOS DURANTE A QUIMIOTERAPIA, NÉ?",
+    "text": "Sim, é possível, desde que haja autorização do médico oncologista responsável pelo acompanhamento. Além disso, Thaís realizará uma avaliação para verificar o tratamento mais adequado e seguro para o seu caso."
+  },
+  {
+    "id": 20,
+    "cat": 8,
+    "title": "QUANDO RESOLVER DÚVIDAS",
+    "text": "Certo! Ficamos à disposição caso tenha alguma dúvida ou precise de mais informações.\n\nCerto! Ficamos à disposição caso tenha alguma dúvida."
+  },
+  {
+    "cat": 5,
+    "title": "MENSAGEM PADRÃO PARA ENVIAR TODOS OS DIAS PARA OS PACIENTES DO DIA",
+    "text": "Bom dia. Hoje é o dia do seu atendimento com a Dra. Thaís.\n\nLembramos que temos uma tolerância de até 10 minutos em caso de atraso. Aguardamos você!\n\n🚨 *Lembrando que estamos localizados em um novo endereço*",
+    "id": 57
+  },
+  {
+    "id": 27,
+    "cat": 5,
+    "title": "MENSAGEM CONFIRMAÇÃO COM AVISO DE THAIS FÉRIAS",
+    "text": "*CONFIRMAÇÃO DO SEU ATENDIMENTO*\n\nBom dia, Sra. [Nome]! Tudo bem?\n\nPassando para confirmar seu horário na *X.*\n\n🚨 *Atenção: caso não haja confirmação com pelo menos 24 horas de antecedência, o horário será automaticamente desmarcado.*"
+  },
+  {
+    "cat": 5,
+    "title": "OBRIGADA PELA CONFIRMAÇÃO",
+    "text": "Muito obrigada pela confirmação!\n\nLembramos que nossa tolerância para atrasos é de até 10 minutos.",
+    "id": 54
+  },
+  {
+    "cat": 5,
+    "title": "CONFIRMAÇÃO QND PAGA DEPOIS",
+    "text": "Obrigada pela confirmação, Sr...\n\nPara finalizar a confirmação do agendamento, é necessário realizar o pagamento da consulta, *no valor de R$ 385,00.*.*\n\nA senhora prefere que eu encaminhe a chave Pix ou o link para pagamento no cartão de crédito?",
+    "id": 75
+  },
+  {
+    "id": 34,
+    "cat": 3,
+    "title": "QUANDO PACIENTE ENVIAR O COMPROVANTE",
+    "text": "Obrigada pelo envio do comprovante."
+  },
+  {
+    "id": 36,
+    "cat": 6,
+    "title": "ENVIOU OS EXAMES",
+    "text": "Obrigada pelo envio do Exame. Temos um prazo de até 72hs para que Thaís possa analisar e respondê-lo."
+  },
+  {
+    "id": 37,
+    "cat": 0,
+    "title": "QUANDO PACIENTE PEDIR PARA AGENDAR NA SEXTA",
+    "text": "Thaís não faz atendimentos às sextas-feiras."
+  },
+  {
+    "id": 40,
+    "cat": 5,
+    "title": "QUANDO NÃO CONFIRMA ATÉ O DIA",
+    "text": "Ainda não recebemos sua confirmação para a consulta.\n\n Pedimos, por gentileza, que nos dê um retorno *até hoje às 17hrs.*\n\n🚨 Caso não haja confirmação dentro desse prazo, o agendamento será *automaticamente desmarcado.*"
+  },
+  {
+    "cat": 7,
+    "title": "THAIS DE FERIAS - MARCAR PARA DEZEMBRO",
+    "text": "No momento, a Dra. Thaís encontra-se de férias, ela retornará aos atendimentos em dezembro. \n\nSerá um prazer verificar uma data disponível para você a partir desse período! \n\nGostaria que verificássemos um horário para deixar seu atendimento agendado para dezembro? 😊",
+    "id": 89
+  },
+  {
+    "id": 42,
+    "cat": 7,
+    "title": "PARA O PACIENTE QUE JÁ DESMARCOU 5 VEZES",
+    "text": "Entendemos, Sra. [Nome]. Esta já é a [Xª] remarcação que realizamos. Podemos fazer um novo agendamento, porém, caso a senhora precise desmarcar novamente, a sessão será considerada como realizada, tá certo?"
+  },
+  {
+    "id": 44,
+    "cat": 7,
+    "title": "Queixa Do Paciente",
+    "text": "Boa tarde, Sra. [Nome]! Tudo bem? Vou repassar sua queixa para Thaís e, assim que tiver um retorno dela, entrarei em contato com a senhora."
+  },
+  {
+    "id": 46,
+    "cat": 7,
+    "title": "DESCULPAS QUANDO O WPP TIVER CONGESTIONADO",
+    "text": "Pedimos desculpas pela demora no retorno! Tivemos um imprevisto durante um dos atendimentos e, devido à alta demanda, não conseguimos responder sua mensagem anteriormente. Agradecemos pela compreensão!"
+  },
+  {
+    "cat": 3,
+    "title": "AGRADECEMOS PELO PAGAMENTO",
+    "text": "Agradecemos pelo pagamento, Sra. [Nome]! Sua consulta está confirmada. Vou lhe encaminhar as orientações para o dia da consulta e nossa localização.",
+    "id": 72
+  },
+  {
+    "cat": 3,
+    "title": "ORIENTAÇÃO",
+    "text": "Caso tenha exames de sangue realizados nos últimos 6 meses, poderá trazê-los no dia da consulta, mas não é obrigatório.\n\nPara a avaliação, o cabelo deve estar seco, mas não é necessário lavá-lo antes da consulta.",
+    "id": 73
+  },
+  {
+    "cat": 3,
+    "title": "LOCALIZAÇÃO",
+    "text": "🚨 *ATENÇÃO* \n\nEstamos localizados em um novo endereço:\n\n *Rua Paulo Lira, 3558 - Candelária, Natal/RN*\n(Instituto Ingrid Lins).\n\nPara facilitar, você pode acessar nossa *localização* por aqui:\n📍https://maps.app.goo.gl/HsMA4tqEnYfAuf1v9?g_st=ic",
+    "id": 74
+  },
+  {
+    "id": 47,
+    "cat": 3,
+    "title": "TEM JUROS?",
+    "text": "Sim, FULANO. No pagamento parcelado, há acréscimo de juros conforme a quantidade de parcelas escolhida. Os valores são informados diretamente no link de pagamento."
+  },
+  {
+    "id": 49,
+    "cat": 6,
+    "title": "PROBLEMAS OU QUEIXA",
+    "text": "Boa tarde, Sra. [Nome]! Entendi. Vou repassar sua queixa para Thaís e, assim que tiver um retorno dela, entrarei em contato com a senhora."
+  },
+  {
+    "id": 51,
+    "cat": 6,
+    "title": "EXAME DE TRICOSPIA DIGITAL",
+    "text": "Durante a consulta, Thaís também realiza o exame de tricoscopia digital, que permite avaliar detalhadamente o couro cabeludo e os fios de cabelo."
+  },
+  {
+    "cat": 6,
+    "title": "EXAMES QUE THAÍS SOLICITA:",
+    "text": "Normalmente são esses os exames que Dra Thaís solicita:\n\nVitamina b12\nVit b9\nFerritina\nVitamina d\nHemograma\nTsh\nHomocisteina\n\nZinco, hemoglobina glicada, glicose em jejum",
+    "id": 58
+  },
+  {
+    "cat": 3,
+    "title": "REALIZOU O PAGAMENTO ERRADO",
+    "text": "Sra. fulana, agradecemos pelo pagamento! Gostaria apenas de esclarecer que o valor de R$ 350,00 correspondia à condição especial para pagamento no dia que foi realizamos o agendamento da consulta. \n\nComo esse prazo já foi encerrado, o valor da consulta é de R$ 385,00. Nesse caso, ficou uma diferença de R$ 35,00. \n\nPor gentileza, poderia enviar o complemento do valor? Agradecemos muito pela compreensão!",
+    "id": 60
+  },
+  {
+    "cat": 0,
+    "title": "QUANDO PERGUNTAM SE ACEITA CONVÊNIO OU PLANO DE SAÚDE",
+    "text": "Thaís inicou a carreira na àrea estética. Hoje é Biomédica pós graduada em Tricologia.",
+    "id": 61
+  },
+  {
+    "cat": 0,
+    "title": "Como funciona o tratamento capilar?",
+    "text": "Não trabalhamos com protocolos fechados e sim com tratamentos personalizados de acordo com necessidade de cada paciente, por isso, é importante agendarmos uma consulta, para que Thaís possa lhe avaliar e indicar o melhor tratamento para o seu caso.",
+    "id": 62
+  },
+  {
+    "cat": 9,
+    "title": "ENDEREÇO",
+    "text": "🚨 *ATENÇÃO* \n\nEstamos localizados em um novo endereço:\n\n *Rua Paulo Lira, 3558 - Candelária, Natal/RN*\n(Instituto Ingrid Lins).\n\nPara facilitar, você pode acessar nossa *localização* por aqui:\n📍https://maps.app.goo.gl/HsMA4tqEnYfAuf1v9?g_st=ic",
+    "id": 64
+  },
+  {
+    "cat": 0,
+    "title": "CONSULTA ONLINE",
+    "text": "Como funciona a Consulta Capilar Online:\n\nAntes da consulta é necessário enviar:\n•⁠  ⁠Imagens de todos os ângulos do cabelo;\n•⁠  ⁠Exames Laboratorais recentes.\n\nNo dia da consulta:\n\n1) Ela realizará uma Anamnese Clínica com você, esta parte é fundamental para entender todo o seu histórico para captar informações que possam ter relação com as suas queixas e geram impacto no diagnóstico e na formulação do seu tratamento personalizado.\n\n2) Por fim, traçamos todo a estratégia e planejamento do seu tratamento para ser realizado e ficamos acompanhando a evolução e quaisquer dúvidas",
+    "id": 66
+  },
+  {
+    "cat": 0,
+    "title": "HORÁRIOS DE FUNCIONAMENTO",
+    "text": "Nossos horários de atendimento são:\n\n• Segunda e quarta-feira: das *13h às 17h.*\n• Terça e quinta-feira:  das *8h30 às 12h15.*",
+    "id": 59
+  },
+  {
+    "cat": 7,
+    "title": "QUANDO THAIS PRECISAR SE AUSENTAR DO ATENDIMENTO",
+    "text": "Por motivos de força maior, a Dra. Thaís precisará se ausentar dos atendimentos de hoje.\n\nGostaríamos de verificar a possibilidade de remarcarmos sua consulta para uma nova data.\nAgradecemos pela compreensão e pedimos desculpas por qualquer transtorno causado.",
+    "id": 81
+  },
+  {
+    "cat": 3,
+    "title": "VALORES",
+    "text": "MMP ou intradermoterapia: R$ 550,00 por sessão.\n\nLaser + MMP: R$ 695,00.\n\nLaser + intradermoterapia: R$ 695,00.\n\nParcelamento: todas essas opções podem ser divididas em até 3 vezes.",
+    "id": 82
+  },
+  {
+    "cat": 5,
+    "title": "MENSAGEM PARA ENVIAR AO LEAD QUE NÃO RESPONDEU MAIS",
+    "text": "Olá, boa tarde, sra. xx. Tudo bem?\n\nPassando para saber se ficou alguma dúvida sobre a consulta com a Dra. Thaís Inojosa.\n\nCaso tenha interesse, posso verificar os horários disponíveis para seu agendamento.",
+    "id": 84
+  },
+  {
+    "cat": 7,
+    "title": "QUANDO NÃO RESPONDEM MAIS PARA AGENDAR",
+    "text": "Podemos dar continuidade ao seu agendamento? \n\nCaso tenha interesse, podemos verificar uma data disponível que fique melhor para o senhor.",
+    "id": 85
+  },
+  {
+    "cat": 8,
+    "title": "FINAL DE SEMANA E FERIADO - MULHER",
+    "text": "Desejamos à senhora um ótimo final de semana e um excelente feriado! 😊",
+    "id": 86
+  },
+  {
+    "cat": 8,
+    "title": "FERIADO E FINAL DE SEMANA - HOMEM",
+    "text": "Desejamos ao senhor um ótimo final de semana e um excelente feriado! 😊",
+    "id": 87
+  },
+  {
+    "cat": 5,
+    "title": "AGENDAMENTO AUTOMATICAMENTE DESMARCADO",
+    "text": "Como não recebemos sua confirmação até o horário estabelecido, seu agendamento para amanhã, às 10h45, foi automaticamente desmarcado.\n\nMas será um prazer receber você em uma nova oportunidade! \nCaso deseje remarcar, é só nos avisar. Ficaremos felizes em encontrar um novo horário para você! ✨",
+    "id": 88
+  },
+  {
+    "cat": 2,
+    "title": "EMISSAO DE RECIBO",
+    "text": "Certo, vamos providenciar a emissão do seu recibo.\n\n O prazo para envio é de até 72 horas. Assim que estiver disponível, encaminharemos para a senhora.",
+    "id": 90
+  },
+  {
+    "cat": 1,
+    "title": "prefere manha ou tarde",
+    "text": "Você tem preferência pelo período da manhã ou da tarde? Assim, posso verificar os horários disponíveis para melhor atendê-la.",
+    "id": 91
+  },
+  {
+    "cat": 1,
+    "title": "CADASTRO",
+    "text": "Vou precisar dos seus dados para realizar o agendamento em nosso sistema, tá bem?",
+    "id": 101
+  },
+  {
+    "cat": 1,
+    "title": "CADASTRO",
+    "text": "*DADOS PARA SEU CADASTRO*\n\nNOME COMPLETO:  \nCPF: \nDATA DE NASCIMENTO: \nEMAIL: \nENDEREÇO COMPLETO: \nCEP:",
+    "id": 100
+  },
+  {
+    "cat": 1,
+    "title": "PARTICULAR",
+    "text": "A Dra. Thaís Inojosa realiza atendimentos particulares. \n\nA consulta é individualizada e inclui uma avaliação capilar completa, com tricoscopia digital para análise do couro cabeludo e dos fios. O atendimento é realizado com horário agendado e tem duração média de 45 minutos.\n\nGostaria de saber o valor da consulta?",
+    "id": 98
+  }
+]
